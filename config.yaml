@@ -1,0 +1,30 @@
+# PromptPPM Configuration
+model:
+  ollama_base_url: "http://{ollama_host}:11434"
+  recognition_model: "{recognition_model}"
+  restoration_model: "{restoration_model}"
+  request_timeout: 120
+  mlm_model: "google-bert/bert-base-multilingual-cased"
+  ppl_model: "EleutherAI/gpt-neo-125m"
+
+retrieval:
+  top_n: 2
+  max_iterations: 3
+  use_iterative_rag: true
+
+sanitization:
+  epsilon: 1.0
+  candidate_top_k: 10
+  weight_prob: 1.0
+  weight_privacy: 0.0
+  weight_perplexity: 0.0
+
+data:
+  fine_tune_data: ""
+  output_dir: "outputs"
+
+device: "auto"
+
+
+
+

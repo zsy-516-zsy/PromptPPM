@@ -1,0 +1,35 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+*.so
+*.egg
+
+# IDE
+.idea/
+*.iml
+
+# Environment / local
+.env
+.venv
+venv/
+
+# Codex
+.agents/
+.codex/
+
+# Large data files
+data/**/*.json
+data/**/*.jsonl
+!data/**/*.py
+!data/**/__init__.py
+
+# Outputs
+outputs/
+*.pptx
+
+# OS
+.DS_Store
+Thumbs.db
