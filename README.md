@@ -153,6 +153,13 @@ PromptPPM/
 |-- examples/                     Usage examples
 ```
 
+## Code Availability
+
+The source code is publicly available at:
+**https://github.com/zsy-516-zsy/PromptPPM**
+
+The source code is publicly available at:
+**https://github.com/zsy-516-zsy/PromptPPM**
 ## Citation
 
 If you use PromptPPM in your research, please cite:
@@ -167,6 +174,4 @@ If you use PromptPPM in your research, please cite:
 ## License
 
 MIT
-
-
 
